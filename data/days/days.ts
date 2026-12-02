@@ -112,6 +112,7 @@ export interface CategorizationOrbState {
     type: "categorization";
     responses: Record<number, string>;
     revealed: boolean;
+    shuffledQuestions: number[];
 }
 
 export type OrbInteractionState =

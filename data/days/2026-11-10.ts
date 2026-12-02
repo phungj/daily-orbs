@@ -83,7 +83,7 @@ const day: DailySet = {
             ],
         },
         {
-            id: "rocks-4-jocks",
+            id: "rocks-4-jocks-i",
             title: "Rocks 4 Jocks",
             category: "science",
             type: "matching",

@@ -234,7 +234,7 @@ const day: DailySet = {
       ]
     },
     {
-      id: "famous-artworks",
+      id: "famous-artworks-i",
       title: "Art History",
       category: "pop-culture",
       type: "matching",

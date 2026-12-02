@@ -32,7 +32,7 @@ export default function CategorizationOrbComponent({
                                                        onIncorrectAnswer,
                                                        onComplete,
                                                    }: CategorizationOrbProps) {
-    const { responses, revealed } = state;
+    const { responses, revealed, shuffledQuestions } = state;
 
     const categoryColor = orbStyles[orb.category].color;
 
@@ -152,7 +152,8 @@ export default function CategorizationOrbComponent({
             </div>
 
             <div className="flex flex-col gap-3">
-                {orb.questions.map((question, index) => {
+                {shuffledQuestions.map(index => {
+                    const question = orb.questions[index];
                     const response = responses[index];
                     const answered = response !== undefined;
                     const wasRevealed = revealed && !answered;

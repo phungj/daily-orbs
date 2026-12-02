@@ -78,6 +78,9 @@ function createInitialInteraction(orb: Orb): OrbInteractionState {
                 type: "categorization",
                 responses: {},
                 revealed: false,
+                shuffledQuestions: orb.questions
+                    .map((_, index) => index)
+                    .sort(() => Math.random() - 0.5),
             };
 
         case "free-response":
