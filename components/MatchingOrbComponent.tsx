@@ -188,7 +188,7 @@ export default function MatchingOrbComponent({
                         width={640}
                         height={480}
                         unoptimized
-                        className="max-h-48 max-w-full w-auto rounded-lg object-contain"
+                        className="max-h-300 max-w-full w-auto rounded-lg object-contain"
                     />
                 )}
             </div>
@@ -213,7 +213,7 @@ export default function MatchingOrbComponent({
                         width={640}
                         height={480}
                         unoptimized
-                        className="max-h-48 max-w-full w-auto rounded-lg object-contain"
+                        className="max-h-300 max-w-full w-auto rounded-lg object-contain"
                     />
                 )}
             </div>

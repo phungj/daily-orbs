@@ -219,8 +219,8 @@ const day: DailySet = {
                     answer: { text: "Colorado" },
                 },
                 {
-                    prompt: "Arches",
-                    answer: { text: "Utah" },
+                    prompt: "Badlands",
+                    answer: { text: "South Dakota" },
                 },
                 {
                     prompt: "Big Bend",
