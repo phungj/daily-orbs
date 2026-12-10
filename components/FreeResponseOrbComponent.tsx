@@ -44,7 +44,6 @@ export default function FreeResponseOrbComponent({
     const safeAnswers = orb.safeAnswers ?? [];
     const complete = foundAnswers.length === orb.answers.length;
     const categoryColor = orbStyles[orb.category].color;
-    const expandable = orb.explanationDisplay === "expandable";
 
     function updateState(updates: Partial<FreeResponseOrbState>) {
         onStateChange({
