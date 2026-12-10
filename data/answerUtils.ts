@@ -2,9 +2,8 @@ import { AcceptedAnswer } from "@/data/days/days";
 
 export function normalizeAnswer(value: string): string {
     return value
-        .trim()
         .toLowerCase()
-        .replace(/\s+/g, " ");
+        .replace(/[^a-z0-9]/g, "");
 }
 
 export function matchesAnswer(

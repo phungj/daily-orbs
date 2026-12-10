@@ -195,6 +195,7 @@ const dailySet: DailySet = {
                 },
                 {
                     text: "Wii",
+                    aliases: ["Nintendo Wii"],
                     explanation: "101.63",
                 },
                 {
