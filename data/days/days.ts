@@ -1,4 +1,5 @@
 import {StaticImageData} from "next/image";
+import type { StaticImport } from "next/dist/shared/lib/get-img-props";
 
 export type OrbCategory =
     | "language"
@@ -20,15 +21,23 @@ export interface QuestionImage {
     alt: string;
 }
 
+export interface QuestionAudio {
+    src: string;
+    alt?: string;
+}
+
 export interface QuestionMedia {
     prompt?: string;
     promptImage?: QuestionImage;
+    promptAudio?: QuestionAudio;
 
     answer?: AcceptedAnswer;
     answerImage?: QuestionImage;
+    answerAudio?: QuestionAudio;
 
     explanation?: string;
     explanationImage?: QuestionImage;
+    explanationAudio?: QuestionAudio;
 }
 
 export interface MatchingQuestion extends QuestionMedia {
@@ -59,6 +68,7 @@ export type Orb =
 
 export interface DailySet {
     date: string;
+    author?: string;
     orbs: Orb[];
 }
 
@@ -133,6 +143,7 @@ export interface GameSession {
 
 export interface FreeResponseOrb extends OrbBase {
     type: "free-response";
+    explanationDisplay?: "inline" | "below";
     prompt: string;
     answers: AcceptedAnswer[];
     safeAnswers?: AcceptedAnswer[];

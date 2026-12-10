@@ -288,7 +288,7 @@ const day: DailySet = {
         },
         {
             id: "uma-musume-i",
-            title: "Uma Musume",
+            title: "Pretty Derby",
             category: "pop-culture",
             type: "matching",
             instructions: "Match each umamusume to her real-life counterpart.",

@@ -44,6 +44,7 @@ export default function FreeResponseOrbComponent({
     const safeAnswers = orb.safeAnswers ?? [];
     const complete = foundAnswers.length === orb.answers.length;
     const categoryColor = orbStyles[orb.category].color;
+    const expandable = orb.explanationDisplay === "expandable";
 
     function updateState(updates: Partial<FreeResponseOrbState>) {
         onStateChange({
@@ -228,56 +229,93 @@ export default function FreeResponseOrbComponent({
                     return (
                         <div
                             key={item.text}
-                            className={`rounded-lg border p-3 flex items-center gap-3 ${
+                            className={`rounded-lg border p-3 ${
                                 found
                                     ? "border-success/40"
                                     : "border-base-300"
                             }`}
                         >
-                            <span className="font-bold text-base-content/60 w-6 text-right">
-                                {index + 1}.
+                            <div className="flex items-start gap-3">
+                <span className="font-bold text-base-content/60 w-6 shrink-0 text-right">
+                    {index + 1}.
+                </span>
+
+                                <div className="flex-1 min-w-0">
+                                    {showAnswer && (
+                                        <div className="flex items-start gap-3">
+                            <span className={found ? "text-success" : ""}>
+                                {item.text}
                             </span>
 
-                            <div className="flex-1 min-w-0">
-                                {showAnswer && (
-                                    <span className={found ? "text-success" : ""}>
-                                            {item.text}
-                                        </span>
-                                )}
-                            </div>
+                                            {item.explanation &&
+                                                orb.explanationDisplay !== "below" && (
+                                                    <span className="ml-auto text-right text-sm text-base-content/70 mt-1">
+                                        {item.explanation}
+                                    </span>
+                                                )}
+                                        </div>
+                                    )}
 
-                            {found && item.explanation && (
-                                <span className="text-sm text-base-content/70">
-        {item.explanation}
-    </span>
-                            )}
+                                    {showAnswer &&
+                                        item.explanation &&
+                                        orb.explanationDisplay === "below" && (
+                                            <div className="flex items-start gap-3 mt-2">
+
+                                                <p className="text-sm text-base-content/70">
+                                                    {item.explanation}
+                                                </p>
+                                            </div>
+                                        )}
+                                </div>
+                            </div>
                         </div>
                     );
                 })}
             </div>
 
-            {foundSafeAnswers.length > 0 && (
+            {(foundSafeAnswers.length > 0 || revealed) && (
                 <div className="flex flex-col gap-2">
+                    <h2 className="font-bold">Other Answers</h2>
+
                     {safeAnswers.map((item, index) => {
-                        if (!isSafeFound(item.text)) return null;
+                        const found = isSafeFound(item.text);
+                        const showAnswer = found || revealed;
+                        const answerNumber = orb.answers.length + index + 1;
+
+                        if (!showAnswer) return null;
 
                         return (
                             <div
                                 key={item.text}
-                                className="rounded-lg border border-base-300 p-3 flex items-center gap-3"
+                                className="rounded-lg border border-base-300 p-3"
                             >
-                                <span className="font-bold text-base-content/60 w-6 text-right">
-                                    {orb.answers.length + index + 1}.
-                                </span>
+                                <div className="flex items-start gap-3">
+                        <span className="font-bold text-base-content/60 w-6 shrink-0 text-right">
+                            {answerNumber}.
+                        </span>
 
-                                <div className="flex-1 min-w-0">
-                                    <span>{item.text}</span>
+                                    <div className="flex-1 min-w-0">
+                                        <div className="flex items-start gap-3">
+                                            <span>{item.text}</span>
 
-                                    {item.explanation && (
-                                        <p className="text-sm text-base-content/70 mt-1">
+                                            {item.explanation &&
+                                                orb.explanationDisplay !== "below" && (
+                                                    <span className="ml-auto text-right text-sm text-base-content/70 mt-1">
                                             {item.explanation}
-                                        </p>
-                                    )}
+                                        </span>
+                                                )}
+                                        </div>
+
+                                        {item.explanation &&
+                                            orb.explanationDisplay === "below" && (
+                                                <div className="flex items-start gap-3 mt-2">
+
+                                                    <p className="text-sm text-base-content/70">
+                                                        {item.explanation}
+                                                    </p>
+                                                </div>
+                                            )}
+                                    </div>
                                 </div>
                             </div>
                         );

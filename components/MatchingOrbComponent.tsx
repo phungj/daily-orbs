@@ -8,6 +8,7 @@ import {
 } from "@/data/days/days";
 import OrbStatus from "@/components/OrbStatus";
 import { orbStyles } from "@/components/orbStyles";
+import QuestionAudioPlayer from "@/components/QuestionAudioPlayer";
 
 interface OrbProps {
     orb: MatchingOrb;
@@ -220,6 +221,18 @@ export default function MatchingOrbComponent({
         );
     }
 
+    function renderPromptAudio(index: number) {
+        const audio = orb.questions[index].promptAudio;
+
+        return audio ? <QuestionAudioPlayer audio={audio} /> : null;
+    }
+
+    function renderAnswerAudio(index: number) {
+        const audio = orb.questions[index].answerAudio;
+
+        return audio ? <QuestionAudioPlayer audio={audio} /> : null;
+    }
+
     function renderExplanation(index: number) {
         const question = orb.questions[index];
 
@@ -240,6 +253,12 @@ export default function MatchingOrbComponent({
                         unoptimized
                         className="max-h-64 w-auto rounded-lg object-contain"
                     />
+                )}
+
+                {question.explanationAudio && (
+                    <div className="flex justify-center w-full">
+                        <QuestionAudioPlayer audio={question.explanationAudio} />
+                    </div>
                 )}
             </>
         );
@@ -273,13 +292,16 @@ export default function MatchingOrbComponent({
                             </h2>
 
                             {remainingPrompts.map(index => (
-                                <button
-                                    key={index}
-                                    className={`btn h-auto min-h-16 whitespace-normal text-wrap transition-colors ${getButtonClass(index, "prompt")}`}
-                                    onClick={() => selectPrompt(index)}
-                                >
-                                    {renderPrompt(index)}
-                                </button>
+                                <div key={index} className="flex flex-col gap-2">
+                                    <button
+                                        className={`btn h-auto min-h-16 whitespace-normal text-wrap transition-colors ${getButtonClass(index, "prompt")}`}
+                                        onClick={() => selectPrompt(index)}
+                                    >
+                                        {renderPrompt(index)}
+                                    </button>
+
+                                    {renderPromptAudio(index)}
+                                </div>
                             ))}
                         </div>
 
@@ -289,13 +311,16 @@ export default function MatchingOrbComponent({
                             </h2>
 
                             {remainingAnswers.map(index => (
-                                <button
-                                    key={index}
-                                    className={`btn h-auto min-h-16 whitespace-normal text-wrap transition-colors ${getButtonClass(index, "answer")}`}
-                                    onClick={() => selectAnswer(index)}
-                                >
-                                    {renderAnswer(index)}
-                                </button>
+                                <div key={index} className="flex flex-col gap-2">
+                                    <button
+                                        className={`btn h-auto min-h-16 whitespace-normal text-wrap transition-colors ${getButtonClass(index, "answer")}`}
+                                        onClick={() => selectAnswer(index)}
+                                    >
+                                        {renderAnswer(index)}
+                                    </button>
+
+                                    {renderAnswerAudio(index)}
+                                </div>
                             ))}
                         </div>
                     </div>
@@ -312,16 +337,18 @@ export default function MatchingOrbComponent({
             {matched.map(index => (
                 <div key={index} className="flex flex-col gap-2">
                     <div className="flex flex-col sm:flex-row gap-2 items-stretch sm:items-center">
-                        <div className="flex-1 rounded-lg border border-success/40 p-3">
+                        <div className="flex-1 rounded-lg border border-success/40 p-3 flex flex-col gap-2">
                             {renderPrompt(index)}
+                            {renderPromptAudio(index)}
                         </div>
 
                         <div className="hidden sm:block text-success">
                             ↔
                         </div>
 
-                        <div className="flex-1 rounded-lg border border-success/40 p-3">
+                        <div className="flex-1 rounded-lg border border-success/40 p-3 flex flex-col gap-2">
                             {renderAnswer(index)}
+                            {renderAnswerAudio(index)}
                         </div>
                     </div>
 
@@ -334,16 +361,18 @@ export default function MatchingOrbComponent({
                     key={`${pair.prompt}-${pair.answer}`}
                     className="flex flex-col sm:flex-row gap-2 items-stretch sm:items-center"
                 >
-                    <div className="flex-1 rounded-lg bg-error/10 border border-error/40 p-3">
+                    <div className="flex-1 rounded-lg bg-error/10 border border-error/40 p-3 flex flex-col gap-2">
                         {renderPrompt(pair.prompt, true)}
+                        {renderPromptAudio(pair.prompt)}
                     </div>
 
                     <div className="hidden sm:block text-error font-bold">
                         ✕
                     </div>
 
-                    <div className="flex-1 rounded-lg bg-error/10 border border-error/40 p-3">
+                    <div className="flex-1 rounded-lg bg-error/10 border border-error/40 p-3 flex flex-col gap-2">
                         {renderAnswer(pair.answer, true)}
+                        {renderAnswerAudio(pair.answer)}
                     </div>
 
                     <span
@@ -358,16 +387,18 @@ export default function MatchingOrbComponent({
             {revealed && remainingPrompts.map(index => (
                 <div key={index} className="flex flex-col gap-2">
                     <div className="flex flex-col sm:flex-row gap-2 items-stretch sm:items-center">
-                        <div className="flex-1 rounded-lg border border-base-300 p-3">
+                        <div className="flex-1 rounded-lg border border-base-300 p-3 flex flex-col gap-2">
                             {renderPrompt(index)}
+                            {renderPromptAudio(index)}
                         </div>
 
                         <div className="hidden sm:block text-base-content/50">
                             ↔
                         </div>
 
-                        <div className="flex-1 rounded-lg border border-base-300 p-3">
+                        <div className="flex-1 rounded-lg border border-base-300 p-3 flex flex-col gap-2">
                             {renderAnswer(index)}
+                            {renderAnswerAudio(index)}
                         </div>
                     </div>
 

@@ -230,8 +230,8 @@ const day: DailySet = {
             ],
         },
         {
-            id: "cheap-or-expensive-i",
-            title: "Cheap or Expensive?",
+            id: "humble-beginnings-i",
+            title: "Humble Beginnings",
             category: "pop-culture",
             type: "categorization",
             instructions: "Decide whether each item originated as an inexpensive, accessible product or as an expensive luxury. Consider its historical origins rather than its modern reputation.",

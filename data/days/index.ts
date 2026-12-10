@@ -13,6 +13,7 @@ import day20261125 from "./2026-11-25";
 import day20261202 from "./2026-12-02";
 import day20261203 from "./2026-12-03";
 import day20261204 from "./2026-12-04";
+import day20261208 from "./2026-12-08";
 
 import type { DailySet } from "./days";
 
@@ -31,6 +32,7 @@ export function loadDays(): DailySet[] {
         day20261125,
         day20261202,
         day20261203,
-        day20261204
+        day20261204,
+        day20261208
     ].sort((a, b) => b.date.localeCompare(a.date));
 }

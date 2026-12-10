@@ -378,7 +378,8 @@ export default function App({ days }: AppProps) {
             }
         }
 
-        const shareText = `Jon's DailyOrbs ${date}\n${result.join("")}`;
+        const shareText =
+            `${(selectedDay.author ?? "Jon")}'s DailyOrbs ${date}\n${result.join("")}`;
 
         await navigator.clipboard.writeText(shareText);
 

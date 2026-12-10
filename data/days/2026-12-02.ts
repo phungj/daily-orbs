@@ -37,6 +37,7 @@ import theTreacheryOfImages from "../../public/images/2026-11-22/the-treachery-o
 
 const day: DailySet = {
     date: "2026-12-02",
+    author: "Ann",
     orbs: [
         {
             id: "ballet-terminology",
