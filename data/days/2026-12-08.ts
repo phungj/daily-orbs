@@ -293,6 +293,7 @@ const dailySet: DailySet = {
                         "2B",
                         "3B",
                         "HR",
+                        "Bunt"
                     ],
                     explanation:
                         "Defined in Rule 9.05(a), this primarily constitutes the batter-runner putting the ball in play, having the ball first hit the ground, a fence, or a fielder (who doesn’t complete a catch), and the fielding team failing to secure the out before the batter-runner safely reaches first base. There are some exceptions to this rule, which are defined in Rule 9.05(b), and some of those exceptions are other answers to this question.",
@@ -353,9 +354,16 @@ const dailySet: DailySet = {
             safeAnswers: [
                 {
                     text: "Strikeout",
+                    aliases: ["Strike out"],
                     explanation:
                         "On the right track, but needs to be more descriptive."
                 },
+                {
+                    text: "Balls",
+                    aliases: ["Ball"],
+                    explanation:
+                        "On the right track, but needs to be more descriptive."
+                }
             ],
         },
 
