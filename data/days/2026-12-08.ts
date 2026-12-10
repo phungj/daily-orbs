@@ -37,26 +37,26 @@ const dailySet: DailySet = {
                     prompt: "JavaScript",
                     answer: {
                         text: "Netscape",
-                        explanation:
-                            "Brendan Eich was hired by Netscape to create a language “to help nonprogrammers create dynamic, interactive Web sites”. He made the first version in 10 days, to meet the deadline for inclusion in Netscape Navigator 2.0.",
                     },
+                    explanation:
+                        "Brendan Eich was hired by Netscape to create a language “to help non-programmers create dynamic, interactive Web sites”. He made the first version in 10 days, to meet the deadline for inclusion in Netscape Navigator 2.0.",
                 },
                 {
                     prompt: "SQL",
                     answer: {
                         text: "IBM",
-                        explanation:
-                            "Created for System R, it was originally called SEQUEL as a pun on the QUEL language used in the Ingres DBMS. The vowels were eventually dropped due to a trademark dispute, and it was given the backronym “Structured Query Language”. That, or Scott Forstie invented it for the AS/400 and named it after himself. Who knows which story is real?",
                     },
+                    explanation:
+                        "Created for System R, it was originally called SEQUEL as a pun on the QUEL language used in the Ingres DBMS. The vowels were eventually dropped due to a trademark dispute, and it was given the backronym “Structured Query Language”. That, or Scott Forstie invented it for the AS/400 and named it after himself. Who knows which story is real?",
                 },
                 {
                     prompt: "HTML",
                     answer: {
                         text: "CERN",
                         aliases: ["European Organization for Nuclear Research"],
-                        explanation:
-                            "Tim Berners-Lee proposed and developed the first HTML standard while working as a researcher at CERN. He requested formal adoption and funding for the project, but CERN declined.",
                     },
+                    explanation:
+                        "Tim Berners-Lee proposed and developed the first HTML standard while working as a researcher at CERN. He requested formal adoption and funding for the project, but CERN declined.",
                 },
                 {
                     prompt: "Python",
@@ -65,59 +65,59 @@ const dailySet: DailySet = {
                         aliases: [
                             "National Research Institute for Mathematics and Computer Science",
                         ],
-                        explanation:
-                            "Created by Guido van Rossum as a successor for the ABC programming language, the goal was to add support for exception handling and the Amoeba operating system (also a CWI project).",
                     },
+                    explanation:
+                        "Created by Guido van Rossum as a successor for the ABC programming language, the goal was to add support for exception handling and the Amoeba operating system (also a CWI project).",
                 },
                 {
                     prompt: "TypeScript",
                     answer: {
                         text: "Microsoft",
-                        explanation:
-                            "Microsoft created TypeScript because they had “increasingly heard from customers that writing application-scale JavaScript [was] just too hard.” The project was led by Anders Hejlsberg, who also led the creation of C#.",
                     },
+                    explanation:
+                        "Microsoft created TypeScript because they had “increasingly heard from customers that writing application-scale JavaScript [was] just too hard.” The project was led by Anders Hejlsberg, who also led the creation of C#.",
                 },
                 {
                     prompt: "Java",
                     answer: {
                         text: "Sun Microsystems",
                         aliases: ["Sun"],
-                        explanation:
-                            "Created by Sun Microsystems as the language for their new platform for smart devices, it was originally called Oak, in reference to the oak tree outside co-creator Bill Joy’s office. It was later renamed to Java, either in reference to the Island of Java in Indonesia, or in reference to all of the coffee the creators were drinking.",
                     },
+                    explanation:
+                        "Created by Sun Microsystems as the language for their new platform for smart devices, it was originally called Oak, in reference to the oak tree outside co-creator Bill Joy’s office. It was later renamed to Java, either in reference to the Island of Java in Indonesia, or in reference to all of the coffee the creators were drinking.",
                 },
                 {
                     prompt: "C",
                     answer: {
                         text: "Bell Labs",
                         aliases: ["Bell Laboratories"],
-                        explanation:
-                            "In support of development on Unix, Dennis Ritchie modified co-worker Ken Thompson’s B programming language to add new data types, pointers, and return values. He originally called it “New B”, before renaming it to C.",
                     },
+                    explanation:
+                        "In support of development on Unix, Dennis Ritchie modified co-worker Ken Thompson’s B programming language to add new data types, pointers, and return values. He originally called it “New B”, before renaming it to C.",
                 },
                 {
                     prompt: "Rust",
                     answer: {
                         text: "Mozilla",
-                        explanation:
-                            "Frustrated by the software crashing in the elevator in his apartment building, creator Graydon Hoare designed the language in his free time while working at Mozilla. When he eventually began speaking internally about it, executives became interested in its potential use in creating a safe web browser engine, and officially sponsored the project.",
                     },
+                    explanation:
+                        "Frustrated by the software crashing in the elevator in his apartment building, creator Graydon Hoare designed the language in his free time while working at Mozilla. When he eventually began speaking internally about it, executives became interested in its potential use in creating a safe web browser engine, and officially sponsored the project.",
                 },
                 {
                     prompt: "Go",
                     answer: {
                         text: "Google",
-                        explanation:
-                            "With the rise of multicore, networked machines, and with a general dislike of languages used internally at Google (especially C++), designers created a language with a focus on static typing, readability, and high performance. The original designers included Ken Thompson, who wrote the precursor to the C programming language.",
                     },
+                    explanation:
+                        "With the rise of multicore, networked machines, and with a general dislike of languages used internally at Google (especially C++), designers created a language with a focus on static typing, readability, and high performance. The original designers included Ken Thompson, who wrote the precursor to the C programming language.",
                 },
                 {
                     prompt: "Kotlin",
                     answer: {
                         text: "JetBrains",
-                        explanation:
-                            "Not finding a suitable JVM language that met their needs for their projects (except Scala, which had slow compilation times), designer Andrey Breslav led the creation of Kotlin. It would eventually go on to replace Java as the preferred language for Android apps.",
                     },
+                    explanation:
+                        "Not finding a suitable JVM language that met their needs for their projects (except Scala, which had slow compilation times), designer Andrey Breslav led the creation of Kotlin. It would eventually go on to replace Java as the preferred language for Android apps.",
                 },
                 {
                     prompt: "Lua",
@@ -128,17 +128,17 @@ const dailySet: DailySet = {
                             "Pontifical Catholic University of Rio de Janeiro",
                             "PUC-Rio",
                         ],
-                        explanation:
-                            "PUC-Rio professor Roberto Ierusalimschy, alongside other members of Tecgraf, created Lua as a language to use for embedding into any of its hardware and software solutions it would sell to clients. They created almost all of their software in-house due to strong trade barriers for hardware and software that existed at the time in Brazil, making it nearly impossible for Brazilian businesses to import these items.",
                     },
+                    explanation:
+                        "PUC-Rio professor Roberto Ierusalimschy, alongside other members of Tecgraf, created Lua as a language to use for embedding into any of its hardware and software solutions it would sell to clients. They created almost all of their software in-house due to strong trade barriers for hardware and software that existed at the time in Brazil, making it nearly impossible for Brazilian businesses to import these items.",
                 },
                 {
                     prompt: "Swift",
                     answer: {
                         text: "Apple",
-                        explanation:
-                            "Needing to replace Objective-C, which remained nearly unchanged since the 1980s, Chris Lattner started developing Swift, taking inspiration from a wide array of languages available at the time. It would eventually pass Objective-C in popularity for apps on the App Store in 2018.",
                     },
+                    explanation:
+                        "Needing to replace Objective-C, which remained nearly unchanged since the 1980s, Chris Lattner started developing Swift, taking inspiration from a wide array of languages available at the time. It would eventually pass Objective-C in popularity for apps on the App Store in 2018.",
                 },
             ],
         },
