@@ -29,7 +29,7 @@ const dailySet: DailySet = {
             category: "language",
             instructions:
                 "Match the programming language to the organization that its creators were employed by at the time of its creation. The organization may not have necessarily been sponsoring the creation of the language.",
-            thresholds: [3, 4, 4],
+            thresholds: [3, 7, 11],
             promptLabel: "Programming Language",
             answerLabel: "Organization",
             questions: [
@@ -154,7 +154,7 @@ const dailySet: DailySet = {
             category: "science",
             instructions:
                 "List the top 10 best-selling video game consoles, according to Wikipedia. Answers in the top 20 will not cost a life.  List includes data from sources as recent as November 2026.  Units in millions of units sold.",
-            thresholds: [2, 3, 4],
+            thresholds: [2, 5, 9],
             prompt: "",
             answers: [
                 {
@@ -276,7 +276,7 @@ const dailySet: DailySet = {
             explanationDisplay: "below",
             instructions:
                 "List the seven main ways a batter can reach first base, according to the official Major League Baseball rulebook.",
-            thresholds: [2, 2, 2],
+            thresholds: [2, 4, 6],
             prompt: "",
             answers: [
                 {
@@ -363,13 +363,13 @@ const dailySet: DailySet = {
         // --------------------------------------------------
 
         {
-            id: "sight-reading-fantasia",
+            id: "sight-reading-i",
             type: "matching",
             title: "Sight-reading: Fantasia",
             category: "pop-culture",
             instructions:
                 "Match each classical work with its excerpt below. All pieces appeared in either Disney's Fantasia (1940) or Fantasia 2000.",
-            thresholds: [2, 2, 3],
+            thresholds: [2, 4, 7],
             promptLabel: "Classical Work",
             answerLabel: "Musical Excerpt",
             questions: [
