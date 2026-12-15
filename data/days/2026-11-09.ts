@@ -7,69 +7,67 @@ const day: DailySet = {
             id: "double-duty",
             title: "Double Duty",
             category: "language",
-            type: "matching",
+            type: "short-answer",
             instructions: "Each clue gives two definitions belonging to a pair of homophones. Identify either word.",
-            promptLabel: "Clue",
-            answerLabel: "Either word",
             thresholds: [2, 4, 6],
             questions: [
                 {
                     prompt: "Military equipment / Significant enough to determine an issue",
                     answer: {
                         text: "Materiel",
-                        aliases: ["Material"]
+                        aliases: ["Material"],
                     },
-                    explanation: "Materiel/Material"
+                    explanation: "Materiel/Material",
                 },
                 {
                     prompt: "The sister of one's parent / A small, colonial insect",
                     answer: {
                         text: "Aunt",
-                        aliases: ["Ant"]
+                        aliases: ["Ant"],
                     },
-                    explanation: "Aunt/Ant"
+                    explanation: "Aunt/Ant",
                 },
                 {
                     prompt: "A soft, gentle manner of speaking / A sudden and often violent seizure of power",
                     answer: {
                         text: "Coo",
-                        aliases: ["Coup"]
+                        aliases: ["Coup"],
                     },
-                    explanation: "Coo/Coup"
+                    explanation: "Coo/Coup",
                 },
                 {
                     prompt: "An adult female sheep / A second-person pronoun",
                     answer: {
                         text: "Ewe",
-                        aliases: ["You"]
+                        aliases: ["You"],
                     },
-                    explanation: "Ewe/You"
+                    explanation: "Ewe/You",
                 },
                 {
                     prompt: "An object of extreme devotion / Not active",
                     answer: {
                         text: "Idol",
-                        aliases: ["Idle"]
+                        aliases: ["Idle"],
                     },
-                    explanation: "Idol/Idle"
+                    explanation: "Idol/Idle",
                 },
                 {
                     prompt: "When something suddenly makes sense / A small, exclusive group of people",
                     answer: {
                         text: "Click",
-                        aliases: ["Clique"]
+                        aliases: ["Clique"],
                     },
-                    explanation: "Click/Clique"
+                    explanation: "Click/Clique",
                 },
                 {
                     prompt: "A gun / A hand gesture",
                     answer: {
                         text: "Piece",
-                        aliases: ["Peace"]
+                        aliases: ["Peace"],
                     },
-                    explanation: "Piece/Peace"
-                }
-            ]
+                    explanation: "Piece/Peace",
+                },
+            ],
         },
         {
             id: "i-like-your-funny-words-magic-man-ii",
