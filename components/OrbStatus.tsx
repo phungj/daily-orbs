@@ -96,10 +96,18 @@ export default function OrbStatus({
                     const slicesNeeded =
                         currentThreshold - previousThreshold;
 
+                    const effectiveCorrectAnswers =
+                        heartsRemaining === 0
+                            ? Math.min(
+                                correctAnswers,
+                                earnedOrbs < 3 ? thresholds[earnedOrbs] : thresholds[2]
+                            )
+                            : correctAnswers;
+
                     const slicesFilled = Math.max(
                         0,
                         Math.min(
-                            correctAnswers - previousThreshold,
+                            effectiveCorrectAnswers - previousThreshold,
                             slicesNeeded
                         )
                     );

@@ -240,7 +240,7 @@ export default function App({ days }: AppProps) {
         updateSession(previous => {
             const current = previous.progress[orbId];
 
-            if (!current || current.completed) {
+            if (!current || current.completed || current.heartsRemaining === 0) {
                 return previous;
             }
 
